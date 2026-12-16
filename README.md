@@ -34,6 +34,6 @@ Không cần sửa vì đăng ký chỉ gửi vào exchange, không biết ai nh
 ## Câu 5
 
 Có. Có thể sửa bằng cách lưu id các tin đã xử lý vào file, gặp id đã có thì bỏ qua.
-
-![Câu 5 - ảnh 1](images/cau5%20(1).png)
 ![Câu 5 - ảnh 2](images/cau5%20(2).png)
+![Câu 5 - ảnh 1](images/cau5%20(1).png)
+
